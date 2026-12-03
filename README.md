@@ -30,7 +30,14 @@
 </p>
 
 <p align="center">
-  <img src="https://ramterstudio.com/assets/lumimax/comparison.png" width="700" alt="Standard vs LumiMax">
+  <a href="https://ramterstudio.com/lumimax/"><img src="https://ramterstudio.com/assets/lumimax/screens/en/1-hero.webp" width="800" alt="LumiMax 2.0: the same MacBook outdoors, its screen washed out by the sun at 500 nits and clear at 1600 nits with XDR boost"></a>
+</p>
+
+<p align="center">
+  <a href="https://ramterstudio.com/assets/lumimax/video/outdoor.mp4"><img src="https://ramterstudio.com/assets/lumimax/video/outdoor.jpg" width="264" alt="Video: a MacBook outdoors, from washed out to clear"></a>
+  <a href="https://ramterstudio.com/assets/lumimax/video/boost.mp4"><img src="https://ramterstudio.com/assets/lumimax/video/boost.jpg" width="264" alt="Video: the brightness keys into XDR boost"></a>
+  <a href="https://ramterstudio.com/assets/lumimax/video/indicators.mp4"><img src="https://ramterstudio.com/assets/lumimax/video/indicators.jpg" width="264" alt="Video: the ten brightness indicators"></a>
+  <br><sub>Click a picture to play the video.</sub>
 </p>
 
 ## Why LumiMax?
@@ -47,7 +54,21 @@ LumiMax uses Apple's native EDR (Extended Dynamic Range) overlay to extend displ
 
 ### 🔆 XDR Brightness Boost
 
-Push your MacBook Pro display up to 1600 nits — the true hardware maximum. Perfect for HDR content, bright outdoor environments, and sunlit offices.
+Push your MacBook Pro display up to 1600 nits — the true hardware maximum. Perfect for HDR content, bright outdoor environments, and sunlit offices. Turn boost on for each XDR display and set how far it goes.
+
+<p align="center"><img src="https://ramterstudio.com/assets/lumimax/screens/en/2-displays.webp" width="720" alt="Boost for each display: the built-in display at 1450 nits and a Pro Display XDR at 1100 nits"></p>
+
+### 🎚️ Ten Brightness Indicators
+
+Choose how the brightness keys show their level: native glass (as in macOS 26), the notch, a classic bar, glass bar, column and halo, sunrise, edge light, light meter or filament. With boost on, the keys keep going past 100% into XDR, with a gold glow at every step. Website version.
+
+<p align="center"><img src="https://ramterstudio.com/assets/lumimax/screens/en/3-indicators.webp" width="720" alt="The ten brightness indicators"></p>
+
+### 🪟 Three Panel Styles
+
+Classic, Tiles of clear glass on macOS 26 and later, or Original: the design before 2.0. Choose in Settings → Panel Style.
+
+<p align="center"><img src="https://ramterstudio.com/assets/lumimax/screens/en/5-looks.webp" width="720" alt="Original, Classic and Tiles"></p>
 
 ### ⌨️ Keyboard Backlight Control
 
@@ -56,6 +77,8 @@ Adjust keyboard backlight brightness with a convenient slider.
 ### 🌙 Display Mode Controls
 
 Quick toggles for Dark Mode, Night Shift, and True Tone right from the menu bar.
+
+<p align="center"><img src="https://ramterstudio.com/assets/lumimax/screens/en/4-controls.webp" width="720" alt="Brightness for every display, Dark Mode, Night Shift, True Tone and the keyboard backlight"></p>
 
 ### 🖥️ Multi-Display Support
 
@@ -70,18 +93,26 @@ Control brightness for all connected displays including Pro Display XDR, LG Ultr
 
 Auto-disable on battery or when charge drops below your set threshold. Timer-based auto-off also available.
 
+<p align="center"><img src="https://ramterstudio.com/assets/lumimax/screens/en/6-safety.webp" width="720" alt="Power settings: only while charging, auto off on low battery, auto-off timer"></p>
+
 ### 🌍 7 Languages
 
 English, Korean, Japanese, Chinese, German, Spanish, and French.
 
 Want to help translate LumiMax into your language? [Open an issue](https://github.com/Joowonoil/LumiMax/issues) or email us at [ramterstudio@gmail.com](mailto:ramterstudio@gmail.com).
 
-## Screenshots
+## Original Style
+
+The design before 2.0. It's still there: choose Original in Settings → Panel Style.
 
 <p align="center">
-  <img src="https://ramterstudio.com/assets/lumimax/screenshot-light.png" width="260" alt="Light Mode">
-  <img src="https://ramterstudio.com/assets/lumimax/screenshot-dark.png" width="260" alt="Dark Mode">
-  <img src="https://ramterstudio.com/assets/lumimax/screenshot-settings.png" width="260" alt="Settings">
+  <img src="https://ramterstudio.com/assets/lumimax/screenshot-light.png" width="260" alt="Original style, Light Mode">
+  <img src="https://ramterstudio.com/assets/lumimax/screenshot-dark.png" width="260" alt="Original style, Dark Mode">
+  <img src="https://ramterstudio.com/assets/lumimax/screenshot-settings.png" width="260" alt="Original style, Settings">
+</p>
+
+<p align="center">
+  <img src="https://ramterstudio.com/assets/lumimax/comparison.png" width="700" alt="Standard vs LumiMax">
 </p>
 
 ## Supported Devices
@@ -135,7 +166,7 @@ One-time purchase. Yours forever. No subscription.
 | ------------------ | ---------------------------------------------------- |
 | **Price**          | One-time purchase; current price shown at checkout   |
 | **Free Trial**     | 3 days with full Pro features                        |
-| **Free Version**   | Basic brightness boost available without Pro         |
+| **After the trial** | LumiMax is locked until you unlock Pro              |
 | **Updates**        | Free lifetime updates                                |
 | **Purchase**       | Website (Gumroad) or Mac App Store                   |
 

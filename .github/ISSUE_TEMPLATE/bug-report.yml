@@ -1,0 +1,78 @@
+name: Bug report
+description: Report a reproducible problem with LumiMax
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Do not post license keys, purchase details or screenshots of private windows.
+  - type: input
+    id: version
+    attributes:
+      label: LumiMax version
+      description: Settings → About shows it.
+      placeholder: "For example: 2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Where you got LumiMax
+      options:
+        - Website or GitHub (DMG)
+        - Homebrew
+        - Mac App Store
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "For example: macOS 26.1"
+    validations:
+      required: true
+  - type: textarea
+    id: displays
+    attributes:
+      label: Displays
+      description: Your Mac model and every connected display. XDR boost depends on the display, so this matters most.
+      placeholder: "For example: MacBook Pro 14-inch (M3 Pro), plus a Pro Display XDR"
+  - type: dropdown
+    id: style
+    attributes:
+      label: Panel style
+      options:
+        - Classic
+        - Tiles
+        - Original
+        - Not sure
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the smallest sequence that reproduces the problem, including your brightness and whether XDR boost was on.
+      placeholder: |
+        1. Open the LumiMax menu
+        2. Turn on XDR boost at ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Screenshots or a screen recording help, as long as nothing private is visible. If the brightness keys are involved, say which other menu bar apps you run.
