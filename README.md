@@ -56,7 +56,7 @@ LumiMax uses Apple's native EDR (Extended Dynamic Range) overlay to extend displ
 
 Push your MacBook Pro display up to 1600 nits — the true hardware maximum. Perfect for HDR content, bright outdoor environments, and sunlit offices. Turn boost on for each XDR display and set how far it goes.
 
-<p align="center"><img src="https://ramterstudio.com/assets/lumimax/screens/en/2-displays.webp" width="720" alt="Boost for each display: the built-in display at 1450 nits and a Pro Display XDR at 1100 nits"></p>
+<p align="center"><img src="https://ramterstudio.com/assets/lumimax/screens/en/2-displays.webp" width="720" alt="Boost for each display: the built-in display at +144% and a Pro Display XDR at +60%"></p>
 
 ### 🎚️ Ten Brightness Indicators
 
@@ -64,9 +64,9 @@ Choose how the brightness keys show their level: native glass (as in macOS 26), 
 
 <p align="center"><img src="https://ramterstudio.com/assets/lumimax/screens/en/3-indicators.webp" width="720" alt="The ten brightness indicators"></p>
 
-### 🪟 Three Panel Styles
+### 🪟 Panel Styles
 
-Classic, Tiles of clear glass on macOS 26 and later, or Original: the design before 2.0. Choose in Settings → Panel Style.
+Classic, Tiles, or Original: the design before 2.0. On macOS 26 and later, Tiles and Original Glass sit on clear glass. Choose in Settings → Panel Style.
 
 <p align="center"><img src="https://ramterstudio.com/assets/lumimax/screens/en/5-looks.webp" width="720" alt="Original, Classic and Tiles"></p>
 
